@@ -73,7 +73,7 @@ pydantic-core==2.41.5
     # via pydantic
 pydantic-settings==2.13.1
     # via worldcup-pool
-pyjwt==2.12.1
+pyjwt==2.13.0
     # via worldcup-pool
 python-dotenv==1.2.2
     # via
